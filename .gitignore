@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+*.xcuserstate
+xcuserdata/
+*.xcworkspace
+!*.xcodeproj/project.xcworkspace/
+DerivedData/
+build/
+*.app
+*.dmg
+*.ipa
+
+# Windows / .NET
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.user
+*.suo
+*.cache
+packages/
+*.nupkg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build artifacts
+*.log
+*.tmp

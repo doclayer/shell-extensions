@@ -1,0 +1,184 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		/* App files */
+		11111111111111111111111A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11111111111111111111111B /* AppDelegate.swift */; };
+		11111111111111111111111C /* DoclayerLocalClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11111111111111111111111D /* DoclayerLocalClient.swift */; };
+		11111111111111111111111E /* GatekeeperDialog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11111111111111111111111F /* GatekeeperDialog.swift */; };
+		/* Extension files */
+		22222222222222222222222A /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22222222222222222222222B /* FinderSync.swift */; };
+		22222222222222222222222C /* DoclayerLocalClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11111111111111111111111D /* DoclayerLocalClient.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		11111111111111111111111B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		11111111111111111111111D /* DoclayerLocalClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoclayerLocalClient.swift; sourceTree = "<group>"; };
+		11111111111111111111111F /* GatekeeperDialog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GatekeeperDialog.swift; sourceTree = "<group>"; };
+		22222222222222222222222B /* FinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderSync.swift; sourceTree = "<group>"; };
+		33333333333333333333333A /* DoclayerFinder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DoclayerFinder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		33333333333333333333333B /* DoclayerFinderSync.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DoclayerFinderSync.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00000000000000000000000A = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000B /* DoclayerFinder */,
+				00000000000000000000000C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B /* DoclayerFinder */ = {
+			isa = PBXGroup;
+			children = (
+				11111111111111111111111B /* AppDelegate.swift */,
+				11111111111111111111111D /* DoclayerLocalClient.swift */,
+				11111111111111111111111F /* GatekeeperDialog.swift */,
+				00000000000000000000000D /* DoclayerFinderSync */,
+			);
+			path = DoclayerFinder;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				33333333333333333333333A /* DoclayerFinder.app */,
+				33333333333333333333333B /* DoclayerFinderSync.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000D /* DoclayerFinderSync */ = {
+			isa = PBXGroup;
+			children = (
+				22222222222222222222222B /* FinderSync.swift */,
+			);
+			path = DoclayerFinderSync;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		44444444444444444444444A /* DoclayerFinder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44444444444444444444444B /* Build configuration list for PBXNativeTarget "DoclayerFinder" */;
+			buildPhases = (
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DoclayerFinder;
+			productName = DoclayerFinder;
+			productReference = 33333333333333333333333A /* DoclayerFinder.app */;
+			productType = "com.apple.product-type.application";
+		};
+		44444444444444444444444C /* DoclayerFinderSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44444444444444444444444D /* Build configuration list for PBXNativeTarget "DoclayerFinderSync" */;
+			buildPhases = (
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DoclayerFinderSync;
+			productName = DoclayerFinderSync;
+			productReference = 33333333333333333333333B /* DoclayerFinderSync.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00000000000000000000000E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 00000000000000000000000F /* Build configuration list for PBXProject "DoclayerFinder" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00000000000000000000000A;
+			productRefGroup = 00000000000000000000000C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				44444444444444444444444A /* DoclayerFinder */,
+				44444444444444444444444C /* DoclayerFinderSync */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		55555555555555555555555A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		55555555555555555555555B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000F /* Build configuration list for PBXProject "DoclayerFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55555555555555555555555A /* Debug */,
+				55555555555555555555555B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		44444444444444444444444B /* Build configuration list for PBXNativeTarget "DoclayerFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55555555555555555555555A /* Debug */,
+				55555555555555555555555B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		44444444444444444444444D /* Build configuration list for PBXNativeTarget "DoclayerFinderSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55555555555555555555555A /* Debug */,
+				55555555555555555555555B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 00000000000000000000000E /* Project object */;
+}
